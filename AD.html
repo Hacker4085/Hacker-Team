@@ -1,0 +1,240 @@
+
+  
+  
+
+
+
+
+
+<style>
+  body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+  }
+  .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background: #f5f5f5;
+  }
+  
+  .logo {
+      font-weight: bold;
+      font-size: 20px;
+      color: #2c3e50;
+  }
+  
+  .apply-btn {
+      background: orange;
+      padding: 10px 15px;
+      border: none;
+      color: white;
+      cursor: pointer;
+  }
+  
+  .navbar {
+      display: flex;
+      justify-content: center;
+      background: white;
+      border-top: 1px solid #ddd;
+      border-bottom: 1px solid #ddd;
+  }
+  
+  .navbar a {
+      padding: 15px 20px;
+      text-decoration: none;
+      color: #333;
+  }
+  
+  .navbar a:hover {
+      background: #eee;
+  }
+  
+  .hero {
+      background:#b0ec98;
+      padding: 40px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+  }
+  
+  .hero img {
+      width: 500px;
+      border-radius: 0px;
+  }
+  
+  .center-img {
+      width: 500px;
+      height:200px;
+      margin-left: -270px;
+  }
+  #el{
+  position: relative;
+  margin-left:-270px;
+  width:
+  }
+
+  #et{
+      color:deepskyblue
+  }
+  #t{
+      color: rgb(207, 240, 20);
+      margin-bottom: -95px;
+      margin-right: 100px;}
+  #i{
+      color: rgb(9, 253, 90);
+      margin-bottom: 10px;
+      margin-left:-100px;
+  }
+  {
+      margin-left: 90px;
+      margin-right: 100px;
+  }
+  #h{
+      margin-left:-500px;
+      margin-right: 100;
+  }
+  #l{
+  margin: left -100px;;
+  }
+  #f{
+      margin-left:390px;
+  }
+  #c{
+      position: relative;
+      margin-top: -65px;
+      margin-left: 578px;
+      background-color: rgb(238, 226, 211);
+      width: 250px;
+      font-size:14.5px;
+      color: #03684f;
+  }
+  #u{
+   width: 10px;
+      height: 10px;
+  }
+  </style>
+  
+  </head>
+  
+  <body>
+  
+  <div class="top-bar">
+      <div class="logo">
+          <span id="u"><img src="8.jpg" height="50px",width="50px"></span>
+          <span id="et">NGOMA</span> -
+          <span id="t">MURAMA</span><span id="d">-</span>
+          <span id="i">RUKIRA TSS</span>
+      </div>
+      
+         <b id="h"> Need help? Call us<br> <span id="l">+250788503444</span></b>
+  <div>
+        <a href="AD.html">  <button class="apply-btn">Apply Now</button></a>
+      </div>
+  </div>
+  
+  <div class="navbar">
+      <a href="hacker web.html">Home</a>
+      <a href="boi.html">About Us</a>
+      <a href="JN.html">Courses</a>
+      <a href="31.html">Events</a>
+      <a href="rr.html">our Teachers</a>
+      <a href="43.html">class</a>
+      <a href="ll.html">Contact</a>
+    <span id="f">  <input type="search" placeholder="search now"></span>
+  </div>
+  
+  <div class="hero">
+
+      
+ 
+    <form> 
+      <h1>REGISTRATION FORM IN ESR TSS</h1>
+    <label >firstname:</label><BR>
+    <input type="text" name="name" placeholder="enter your firstname"/><BR>
+    <label>last name:</label><BR>
+    <input type="text" name="name" placeholder="enter your last name"/><BR>
+    <label>Marks:</label><BR>
+    <input type="text" name="mark" placeholder="enter your marks  national examination"/><BR>
+    <label>section</label><br>
+    
+    <select id="level" onchange="changeLevel()">
+        <option>Choose</option>
+        <option value="O">O-LEVEL</option>
+        <option value="E">E-LEVEL</option>
+      </select>
+                                                                            
+    
+      
+      <div id="o" style="display:none;">
+        <input type="radio" name="c" value="S1"> S1<br>
+        <input type="radio" name="c" value="S2"> S2<br>
+        <input type="radio" name="c" value="S3"> S3
+      </div>
+      
+      <div id="e" style="display:none;">
+        <input type="radio" name="c" value="L3" onclick="showCombo()"> L3<br>
+        <input type="radio" name="c" value="L4" onclick="showCombo()"> L4<br>
+        <input type="radio" name="c" value="L5" onclick="showCombo()"> L5
+      </div>
+    
+      
+      <div id="combo" style="display:none;">
+        <p>Choose Combination:</p>
+        <select id="combobox">
+          <option value="SWD">SWD</option>
+          <option value="BDC">BDC</option>
+        </select><br><br>
+      </div>
+      
+     <a href="noi.html">  <button>SUBMIT</button></a>
+    </form>
+   
+    <script>
+    
+    function changeLevel() {
+    var x = document.getElementById("level").value;
+    
+    document.getElementById("o").style.display = "none";
+    document.getElementById("e").style.display = "none";
+    document.getElementById("combo").style.display = "none";
+    
+    if (x == "O") {
+    document.getElementById("o").style.display = "block";
+    }
+    else if (x == "E") {
+    document.getElementById("e").style.display = "block";
+    }
+    }
+    
+    function showCombo() {
+    document.getElementById("combo").style.display = "block";
+    }
+    
+    function submitForm() {
+    var level = document.getElementById("level").value;
+    
+    var classValue = document.querySelector('input[name="c"]:checked');
+    var combo = document.getElementById("combobox").value;
+    
+    alert(
+    "Level: " + level +
+    "\nClass: " + (classValue ? classValue.value : "none") +
+    "\nCombination: " + combo
+    );
+    }
+    
+    </script>
+    
+      
+      
+</div>        
+  
+  </div>
+  </body>
+  
+  
+  </html> 
+                                                    
+      
