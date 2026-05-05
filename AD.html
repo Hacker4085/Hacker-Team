@@ -57,6 +57,8 @@
       display: flex;
       justify-content: space-around;
       align-items: center;
+      height: 500px;
+      font-size: 20px;
   }
   
   .hero img {
@@ -114,6 +116,18 @@
    width: 10px;
       height: 10px;
   }
+  #lio{
+background-color: red;
+color:whitesmoke;
+  }
+  #sea{
+    background-color: rgb(6, 12, 0);
+    color: ghostwhite;
+  }
+  #yy{
+margin-left:120x;
+margin-right:100px;
+  }
   </style>
   
   </head>
@@ -139,9 +153,10 @@
       <a href="boi.html">About Us</a>
       <a href="JN.html">Courses</a>
       <a href="31.html">Events</a>
-      <a href="rr.html">our Teachers</a>
+      <a href="terr.html">our Teachers</a>
       <a href="43.html">class</a>
       <a href="ll.html">Contact</a>
+      <a href="0.html">permition</a>
     <span id="f">  <input type="search" placeholder="search now"></span>
   </div>
   
@@ -150,13 +165,13 @@
       
  
     <form> 
-      <h1>REGISTRATION FORM IN ESR TSS</h1>
+      <h1 id="yy">REGISTRATION FORM IN ESR TSS</h1>
     <label >firstname:</label><BR>
     <input type="text" name="name" placeholder="enter your firstname"/><BR>
     <label>last name:</label><BR>
     <input type="text" name="name" placeholder="enter your last name"/><BR>
     <label>Marks:</label><BR>
-    <input type="text" name="mark" placeholder="enter your marks  national examination"/><BR>
+    <input type="number" name="mark" placeholder="enter your marks  national examination"/><BR>
     <label>section</label><br>
     
     <select id="level" onchange="changeLevel()">
@@ -186,9 +201,10 @@
           <option value="SWD">SWD</option>
           <option value="BDC">BDC</option>
         </select><br><br>
-      </div>
+      </div><br><br>
       
-     <a href="noi.html">  <button>SUBMIT</button></a>
+       <button id="sea">SUBMIT</button></a>
+     <input type="reset" value="clear" id="lio">
     </form>
    
     <script>
