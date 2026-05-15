@@ -70,15 +70,15 @@ body {
 }
 #el{
 position: relative;
-margin-left:-270px;
-width:
+margin-left:-140px;
+margin-top: 100px;
 }
 #e{
-    positioN:;
-  margin-left: -600px;
+    positioN:relative;
  margin-bottom:100px;
-    right:500px;
     height:100px;
+    margin-left: -350px; ;
+
   
 }
 #et{
@@ -109,8 +109,8 @@ margin: left -100px;;
 }
 #c{
     position: relative;
-    margin-top: -65px;
-    margin-left: 578px;
+    margin-top: -120px;
+    margin-left: 768px;
     background-color: rgb(238, 226, 211);
     width: 250px;
     font-size:14.5px;
@@ -119,6 +119,66 @@ margin: left -100px;;
 #u{
  width: 10px;
     height: 10px;
+}
+#lal{
+    position: relative;
+border: 10px solid rgb(86, 220, 253);
+border-radius: 50%;
+width: 250px;
+height: 180px;
+margin-left: 150px;
+margin-top: -70px;
+
+}
+#fa{
+    position: relative;
+    border: 10px solid rgb(86, 220, 253); 
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);  
+    height: 200px; 
+    width: 230px;
+
+}
+.card{
+    position: relative;
+}
+
+.overlay{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(9, 211, 247, 0.7);
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    opacity: 0;
+    transition: 0.5s;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+.card:hover .overlay{
+    opacity: 1;
+}
+#q{
+    position: relative;
+    top: 50%;
+    left: 50px;
+    transform: translate(-50%, -50%);
+
+    background: rgba(76, 210, 243, 0.6);
+    color: white;
+
+    padding: 10px 20px;
+
+    font-size: 25px;
+    font-weight: bold;
+}
+.center-img{
+    width: 500px;
+    height: 200px;
+    margin-left: -490px;
 }
 </style>
 
@@ -141,21 +201,40 @@ margin: left -100px;;
 </div>
 
 <div class="navbar">
-    <a href="#">Home</a>
+    <a href="hacker web.html">Home</a>
     <a href="boi.html">About Us</a>
     <a href="JN.html">Courses</a>
     <a href="31.html">Events</a>
     <a href="terr.html">our Teachers</a>
     <a href="43.html">class</a>
     <a href="ll.html">Contact</a>
-    <a href="0.html">permition</a>
+    <a href="0.html">permiion</a>
   <span id="f">  <input type="search" placeholder="search now"></span>
 </div>
 
 <div class="hero">
-   <a href="AWA.HTML">  <img src="0.jpg" alt="students"></a>
-   <div id="el"> <a href="hh.html">  <img src="1u.jpg" class="center-img" alt="school"></a></div>
-   <div id="e"> <a href="ama.html"> <img src="007.jpg" alt="activity"></a></div>
+   <a <div class="hero">
+
+    <div class="card">
+       <a href="AWA.HTML">
+          <img src="2.jpg" alt="students" id="lal">
+       </a>
+       <div class="overlay">L3SWD internaship</div>
+    </div>
+ 
+    <div  class="card">
+       <a href="hh.html">
+          <img src="1u.jpg" class="center-img" alt="school" id="el">
+       </a>
+       <div class="overlay" id="q">MORNING ASSEMBLE</div>
+    </div>
+ 
+    <div id="e" class="card">
+       <a href="ama.html">
+          <img src="11.jpg" alt="activity" id="fa">
+       </a>
+       <div class="overlay">L3BDC internaship</div>
+    </div>
 
 </div>
 <p id="c"><b><i>SCIENCE-CONSIENCE-DISCIPLINE</i></b></p>
